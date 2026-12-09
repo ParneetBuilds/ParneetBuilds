@@ -14,9 +14,11 @@ I'm a student passionate about technology, programming, cybersecurity and buildi
 - Git & GitHub
 
 ### 🚀 Projects
-- College Website
+
+- **[CampusX – Smart College Management](https://github.com/ParneetBuilds/campusx-college-management)** – A modern college management website featuring student, teacher and admin dashboards.
+  - [🌐 Live Demo](https://parneetbuilds.github.io/campusx-college-management/)
+
 - Result Management System
-- Python & SQL Practice Projects
 
 ### 🎯 Goals
 - Improve my programming skills
