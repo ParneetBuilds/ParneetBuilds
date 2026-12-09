@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**ParneetBuilds/ParneetBuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Parneet Singh! 👋
 
-Here are some ideas to get you started:
+🎓 BCA Student | Cyber Security Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a student passionate about technology, programming, cybersecurity and building useful projects.
+
+### 💻 Skills & Learning
+- Python
+- SQL
+- Cyber Security
+- Microsoft Excel
+- MS Office
+- Git & GitHub
+
+### 🚀 Projects
+- College Website
+- Result Management System
+- Python & SQL Practice Projects
+
+### 🎯 Goals
+- Improve my programming skills
+- Build real-world projects
+- Explore Cyber Security
+- Learn new technologies
+- Contribute to Open Source
+
+### 📫 Connect with me
+- GitHub: [@ParneetBuilds](https://github.com/ParneetBuilds)
+
+---
+⭐ Thanks for visiting my profile!
